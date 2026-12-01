@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Secli 如何處理你的資料：照片、影片與音樂只在 iPhone 上處理；匿名使用統計需經你同意。">
+<title>Secli 隱私權政策</title>
+<link rel="alternate" hreflang="zh-Hant" href="https://kayllawen.github.io/secli/privacy/">
+<link rel="alternate" hreflang="en" href="https://kayllawen.github.io/secli/privacy/en/">
+<style>
+  :root {
+    --bg: #ffffff; --text: #1d1d1f; --muted: #6e6e73; --line: #d2d2d7; --link: #0066cc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #000000; --text: #f5f5f7; --muted: #a1a1a6; --line: #424245; --link: #2997ff; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Helvetica Neue", "Noto Sans TC", sans-serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  nav { text-align: right; font-size: 15px; margin-bottom: 24px; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 12px; letter-spacing: -0.01em; }
+  h2 { font-size: 20px; line-height: 1.35; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  .meta { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
+  ul { padding-left: 1.25em; margin: 8px 0; }
+  li { margin: 6px 0; }
+  p { margin: 8px 0; }
+  a { color: var(--link); text-decoration: none; overflow-wrap: anywhere; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="en/" hreflang="en" lang="en">English</a></nav>
+<h1>Secli 隱私權政策</h1>
+<p class="meta">生效日期：2026 年 12 月 1 日<br>
+開發者：Hsiao Jou Wen（Kaylla）<br>
+聯絡信箱：<a href="mailto:kayllawen@gmail.com">kayllawen@gmail.com</a></p>
+<h2 id="s1">1. 摘要</h2>
+<ul>
+  <li>你的照片、影片、音樂和你輸入的文字，<strong>都只在你的 iPhone 上處理，不會上傳</strong>。</li>
+  <li>Secli 不需要帳號，沒有廣告，也不做跨 App 追蹤。</li>
+  <li>只有在你同意後，Secli 才會透過第三方分析服務 PostHog 傳送<strong>匿名使用統計</strong>。預設關閉，可隨時在「設定」關閉。</li>
+</ul>
+<h2 id="s2">2. 照片、影片與音樂</h2>
+<ul>
+  <li>AI 分析、剪輯與輸出都在你的裝置上完成。Secli 沒有自己的伺服器，也不會把你的照片、影片、音樂、文字或專案名稱傳到任何地方。</li>
+  <li>Secli 會在你第一次需要讀取照片時（例如開啟「新增回憶」）請求「照片」權限。你可以只允許部分照片，並隨時到 iOS「設定」更改。</li>
+  <li>如果原檔存在 iCloud 照片，App 會請「照片」從你自己的 iCloud 下載原檔。下載由 Apple 處理；Secli 只在這支 iPhone 上使用下載後的原檔。</li>
+  <li>匯出的影片只存進你的「照片」圖庫，或由你自己選擇分享到哪裡。</li>
+</ul>
+<h2 id="s3">3. 匿名使用統計（選擇性）</h2>
+<ul>
+  <li><strong>預設不傳送。</strong> 只有在你於首頁邀請卡點「同意」，或在「設定 › 隱私與引導」打開「分享匿名使用統計」後，Secli 才會透過 PostHog（PostHog, Inc.，資料存放在美國）傳送匿名使用統計。</li>
+  <li><strong>內容</strong>：用了哪些功能（例如建立回憶、編輯片段、輸出影片）、操作結果（成功、部分成功、失敗類別）、處理時間區間、App 版本、iOS 版本、裝置類型（手機）與這次使用的工作階段代碼。</li>
+  <li><strong>不包含</strong>：照片、影片、音樂、文字、專案名稱、搜尋字詞、位置、聯絡資料或任何帳號資料。</li>
+  <li><strong>匿名識別碼</strong>：每筆統計帶一個 App 隨機產生的識別碼，只用來把同一段同意期間的統計歸在一起。它不是 Apple 的廣告識別碼（IDFA），也不是 IDFV，不會和你的身分連結。（App Store 隱私標籤中，我們保守地把它列為「裝置 ID：未與你連結」。）</li>
+  <li><strong>IP 與位置</strong>：連線時 PostHog 伺服器會短暫收到你的 IP 位址，但我們已設定 PostHog <strong>不保存 IP</strong>，也<strong>不用 IP 推算位置</strong>。</li>
+  <li><strong>用途</strong>：只用來了解功能使用情況、改善 Secli。不用於廣告、不出售，也不會和其他 App 或網站的資料合併。</li>
+  <li><strong>關閉</strong>：關閉時，App 會送出最後一筆「已關閉」紀錄，之後不再傳送，並刪除這支 iPhone 上的匿名識別碼和尚未送出的統計。之後再次開啟會產生新的識別碼，無法和先前的資料連結。</li>
+  <li><strong>保留期限</strong>：統計資料在 PostHog 保留 1 年後刪除。</li>
+</ul>
+<h2 id="s4">4. 我們不收集的資料</h2>
+<p>Secli 不收集：姓名、電子郵件、電話、通訊錄、精確或大概位置、照片與影片內容、健康資料、財務資料、廣告識別碼，也不使用 App Tracking Transparency 追蹤你。</p>
+<h2 id="s5">5. 外部連結與意見回饋</h2>
+<ul>
+  <li>如果你主動開啟音樂授權或來源連結，連線由該網站處理，適用該網站的隱私權政策。</li>
+  <li>「聯絡我們」會開啟你的「郵件」App，由你自己寄出。我們只會用你的來信內容與信箱回覆你，不會加入任何名單。信件內附的 App 版本、iOS 版本與機型，你可以在寄出前刪除。</li>
+</ul>
+<h2 id="s6">6. 兒童</h2>
+<p>Secli 不要求任何個人資料，也不是專為兒童設計的服務。</p>
+<h2 id="s7">7. 你的選擇</h2>
+<ul>
+  <li>隨時可在「設定 › 隱私與引導」關閉匿名使用統計。</li>
+  <li>隨時可在 iOS「設定」更改「照片」權限。</li>
+  <li>因為統計資料是匿名的，我們無法辨識哪些資料屬於你；如有疑問，請來信 <a href="mailto:kayllawen@gmail.com">kayllawen@gmail.com</a>。</li>
+</ul>
+<h2 id="s8">8. 政策變更</h2>
+<p>如本政策有重大變更，會更新本頁的生效日期，並在 App 更新說明中告知。</p>
+<h2 id="s9">9. 聯絡我們</h2>
+<p><a href="mailto:kayllawen@gmail.com">kayllawen@gmail.com</a></p>
+</main>
+</body>
+</html>
